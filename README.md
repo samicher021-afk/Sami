@@ -163,7 +163,7 @@ Cher
   <footer>
     <p>© 2025 ساعات النخبة. جميع الحقوق محفوظة.</p>
     <div class="social">
-      <a href="https://wa.me/201000000000">واتساب</a> |
+      <a href="https://wa.me/21366900000">واتساب</a> |
       <a href="https://instagram.com/">إنستغرام</a>
     </div>
   </footer>
